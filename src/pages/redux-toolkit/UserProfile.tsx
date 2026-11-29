@@ -36,9 +36,7 @@ const UserProfile = () => {
 
             {loading && <p>Loading...</p>}
 
-            {error && (
-                <p style={{ color: "red" }}>{error}</p>
-            )}
+            {error && <p style={{ color: "red" }}>{error}</p>}
 
             {user && (
                 <pre>{JSON.stringify(user, null, 2)}</pre>
